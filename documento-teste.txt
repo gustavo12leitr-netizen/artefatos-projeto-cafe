@@ -1,6 +1,7 @@
 Este é um artefato de teste criado para a prática de gestão de configuração.
 Benefícios para o time de desenvolvimento
 
+BENEFÍCIOS
 Centralização de todos os artefatos (requisitos, diagramas, código, testes).
 
 Controle de versão: histórico de alterações preservado.
