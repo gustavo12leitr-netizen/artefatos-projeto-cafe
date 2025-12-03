@@ -1,1 +1,27 @@
 Este é um artefato de teste criado para a prática de gestão de configuração.
+Benefícios para o time de desenvolvimento
+
+Centralização de todos os artefatos (requisitos, diagramas, código, testes).
+
+Controle de versão: histórico de alterações preservado.
+
+Redução de erros por perda de arquivos.
+
+Colaboração facilitada entre os membros da equipe.
+
+Governança mais eficiente através de rastreamento e auditoria.
+
+Aumento da qualidade do processo (ITIL).
+
+Conformidade com boas práticas de gestão (COBIT).
+
+Melhora do impacto ambiental (ESG), evitando múltiplas cópias e impressões.
+
+Segurança e confiabilidade na entrega de projetos.
+
+REFLEXÃO
+A prática permitiu compreender a importância da gestão de configuração como suporte à Governança de TI e ao controle estratégico de artefatos dentro de um projeto de software. A criação do repositório mostrou como é essencial manter documentos, requisitos e código-fonte de forma centralizada, organizada e versionada.
+
+Além disso, percebi como ferramentas desse tipo atendem às boas práticas de ITIL e COBIT, garantindo rastreabilidade, confiabilidade e padronização dos processos. Também é possível notar impactos positivos em ESG, pois reduz retrabalho, perdas de arquivos e necessidade de materiais físicos.
+
+Concluo que esse conhecimento será muito útil na minha profissão, pois aumenta a maturidade do projeto, organiza entregas, facilita auditorias e promove um ambiente de desenvolvimento mais seguro e eficiente.
